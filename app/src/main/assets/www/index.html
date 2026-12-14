@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>(yurt) — Лагерь</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-theme="dark" data-dlgpos="bottom">
+<canvas id="game"></canvas>
+
+<div id="hud">
+  <div id="hud-info" class="glass">
+    <div id="hud-av"></div>
+    <div class="hi"><div id="hud-day"></div><div id="hud-time"></div></div>
+    <button id="hud-rel" class="ib">♥</button>
+  </div>
+  <div id="hud-loc"></div>
+  <div id="hud-quest" class="glass"></div>
+  <div id="hud-btns" class="glass">
+    <button data-a="pause">⏸</button><button data-a="save">💾</button><button data-a="settings">⚙</button>
+    <button data-a="map">🗺</button><button data-a="journal">📜</button><button data-a="mute">🔊</button><button data-a="lang">🌐</button>
+  </div>
+  <canvas id="mini" width="150" height="150"></canvas>
+  <div id="prompt"></div>
+  <div id="fps"></div>
+</div>
+
+<div id="ui">
+  <div id="screen"></div>
+  <div id="notes"></div>
+  <div id="toasts"></div>
+  <div id="banner"></div>
+</div>
+<div id="fade"></div>
+<div id="boot"><span class="brand"><i>(</i>yurt<i>)</i></span><small>Лагерь / Camp</small><div class="bar2"><i></i></div></div>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="lang/ru.js"></script>
+<script src="lang/en.js"></script>
+<script src="js/save.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/voice.js"></script>
+<script src="js/input.js"></script>
+<script src="js/customization.js"></script>
+<script src="js/world.js"></script>
+<script src="js/render.js"></script>
+<script src="js/player.js"></script>
+<script src="js/npc.js"></script>
+<script src="js/quests.js"></script>
+<script src="js/quests_extra.js"></script>
+<script src="js/story.js"></script>
+<script src="js/dialogue.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/game.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
